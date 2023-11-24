@@ -8,6 +8,6 @@
 > > > ### **TLAXIACO, OAX A 30 DE NOVIEMBRE DEL 2023**
 > > > ### **REALIZADO POR:**
 > > > ### * Nelsy Ortiz López
-> > > ### * Jeanette Arlet Salazar Nicolás
+> > > ### * Jeanette Arlet Salazar 
 > > > ### * Maribel Lucero Zuñiga
 > > > ### * Ana Michel Leon Leon
