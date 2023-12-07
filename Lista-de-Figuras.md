@@ -89,5 +89,3 @@ ILUSTRACIÓN 43 RF-29 Registrar pedido
 ILUSTRACIÓN 44 RF-30 Buscar pedido
 
 ILUSTRACIÓN 45 RF-31 Actualizar pedido
-
-ILUSTRACIÓN 46 RF-32
