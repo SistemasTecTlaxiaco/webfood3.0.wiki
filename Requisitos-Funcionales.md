@@ -42,12 +42,14 @@
 ### Ilustración 22 RF-08 Registrar y acumular los tokens o recompensas de los clientes
 ![22](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/ea0ac2d1-b39a-49e7-b6df-f151e0a94b7a)
 ![23](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/019b2e4b-d9fe-4f86-a104-2c9c5d2ba361)
+
 ![24](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/99e6350e-d719-4653-822b-da514866e554)
 ### TABLA 19 RF-08 Registrar y acumular los tokens o recompensas de los clientes
 ![25](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/8ed88f7b-846f-463d-af69-e5698cca9939)
 ### Ilustración 23 RF-09 Canjear los tokens o recompensas de los clientes
 ![26](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/9026ed7b-7140-4185-85fb-91d20296f1cc)
 ![27](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/4e559209-9ccc-4673-8e71-d9f95f95372c)
+
 ![28](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/bb6500bd-98ec-486f-9afc-d3a04ea8d9e2)
 ### TABLA 20 RF-09 Canjear los tokens o recompensas de los clientes
 ![29](https://github.com/SistemasTecTlaxiaco/webfood3.0/assets/90294462/5baa01f3-4af5-403c-b441-7bf0eb62825e)
