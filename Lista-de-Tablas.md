@@ -83,3 +83,15 @@ TABLA 40 RF-29 Registrar pedido
 TABLA 41 RF-30 Buscar pedido
 
 TABLA 42 RF-31 Actualizar pedido
+
+TABLA 43 RNF-1 EFICIENCIA
+
+TABLA 44 RNF-2 Seguridad de datos
+
+TABLA 45 RNF-3 Usabilidad
+
+TABLA 46 RNF-4 Portabilidad
+
+TABLA 47 RNF-5 Disponibilidad
+
+TABLA 48 RNF-6 Robustez
