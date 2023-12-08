@@ -91,3 +91,17 @@ ILUSTRACIÓN 44 RF-30 Buscar pedido
 ILUSTRACIÓN 45 RF-31 Actualizar pedido
 
 ILUSTRACIÓN 46 REQUISITOS NO FUNCIONALES
+
+ILUSTRACIÓN 47 Gestionar clientes
+
+ILUSTRACIÓN 48 Gestionar proveedores
+
+ILUSTRACIÓN 49 Gestionar compra
+
+ILUSTRACIÓN 50 Gestionar ventas
+
+ILUSTRACIÓN 51 Gestionar bonificaciones
+
+ILUSTRACIÓN 52 Gestionar pedidos
+
+ILUSTRACIÓN 53 Gestionar socios
